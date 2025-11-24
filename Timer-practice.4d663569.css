@@ -1,0 +1,71 @@
+body {
+  color: #000;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  display: flex;
+}
+
+.title {
+  font-family: Antic Slab, serif;
+  font-size: 46px;
+  font-weight: 500;
+}
+
+.inputTime {
+  border: 1px solid #15725e;
+  border-radius: 5px;
+  outline: none;
+  width: 230px;
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  font-family: "Exo 2", sans-serif;
+  font-size: 18px;
+  transition: all .3s;
+}
+
+.inputTime:focus {
+  border-color: #00d4ad;
+}
+
+.timer {
+  color: #000;
+  text-align: center;
+  background-color: #42f1cc;
+  border: 1px solid #15725e;
+  border-radius: 3px;
+  margin-bottom: 25px;
+  padding: 15px 35px;
+  font-size: 36px;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background-color: #066656;
+  border: none;
+  border-radius: 2px;
+  margin: 5px;
+  padding: 10px 20px;
+  font-family: "Exo 2", sans-serif;
+  font-size: 20px;
+  transition: all .3s;
+  box-shadow: 0 4px 6px #0003;
+}
+
+button:hover {
+  background-color: #034b3f;
+  box-shadow: 0 6px 10px #0000004d;
+}
+
+.box {
+  background-color: #f5db47;
+  border-radius: 10px;
+  width: 150px;
+  height: 150px;
+  margin: 20px;
+}
+/*# sourceMappingURL=Timer-practice.4d663569.css.map */
